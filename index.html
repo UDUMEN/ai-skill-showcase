@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Skill Showcase: Neural Data Visualizer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="A stunning interactive web application showcasing the Data Visualizer AI Skill.">
+</head>
+<body>
+    <canvas id="networkCanvas"></canvas>
+    
+    <div class="ui-container">
+        <header class="glass-panel">
+            <h1>Neural Data <span>Visualizer</span></h1>
+            <p>Showcasing the AI Data Visualizer Skill with interactive node generation.</p>
+        </header>
+
+        <main class="controls-panel glass-panel">
+            <div class="control-group">
+                <label for="nodeCount">Network Density</label>
+                <input type="range" id="nodeCount" min="50" max="300" value="150">
+            </div>
+            <div class="control-group">
+                <label for="connectionRadius">Connection Radius</label>
+                <input type="range" id="connectionRadius" min="50" max="250" value="120">
+            </div>
+            <div class="control-group">
+                <label for="speed">Particle Speed</label>
+                <input type="range" id="speed" min="1" max="10" value="3">
+            </div>
+            <button id="pulseBtn" class="primary-btn">Send Neural Pulse</button>
+        </main>
+
+        <footer class="glass-panel">
+            <div class="stats">
+                <div class="stat-item"><span id="fpsCounter">60</span> FPS</div>
+                <div class="stat-item"><span id="activeNodes">150</span> Nodes</div>
+            </div>
+            <p class="tagline">Built by AI Agent • GitHub Integration Demo</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
